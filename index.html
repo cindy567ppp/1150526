@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background:#111;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* HERO */
+    .hero{
+      width:100%;
+      min-height:100vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("me.jpg") center center/cover no-repeat;
+      position:relative;
+      display:flex;
+      flex-direction:column;
+    }
+
+    /* NAVBAR */
+    .navbar{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:30px 60px;
+    }
+
+    .logo{
+      font-size:42px;
+      font-weight:900;
+      line-height:0.9;
+      letter-spacing:2px;
+    }
+
+    .menu{
+      display:flex;
+      gap:18px;
+    }
+
+    .menu a{
+      text-decoration:none;
+      color:white;
+      border:2px solid rgba(255,255,255,0.7);
+      padding:12px 28px;
+      font-size:18px;
+      transition:0.3s;
+      backdrop-filter: blur(4px);
+      background:rgba(255,255,255,0.1);
+    }
+
+    .menu a:hover{
+      background:white;
+      color:black;
+    }
+
+    /* CONTENT */
+    .content{
+      flex:1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:60px;
+      gap:40px;
+    }
+
+    .left{
+      max-width:700px;
+    }
+
+    .left h1{
+      font-size:90px;
+      line-height:0.95;
+      font-weight:900;
+      margin-bottom:25px;
+    }
+
+    .left p{
+      font-size:24px;
+      color:#f2f2f2;
+      margin-bottom:40px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      text-decoration:none;
+      padding:16px 40px;
+      font-size:20px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn-primary{
+      background:#ff6a00;
+      color:black;
+    }
+
+    .btn-primary:hover{
+      background:#ff8f3a;
+    }
+
+    .btn-outline{
+      border:2px solid white;
+      color:white;
+      background:transparent;
+    }
+
+    .btn-outline:hover{
+      background:white;
+      color:black;
+    }
+
+    .right{
+      max-width:400px;
+      text-align:right;
+    }
+
+    .right h2{
+      font-size:42px;
+      margin-bottom:20px;
+    }
+
+    .right p{
+      font-size:22px;
+      line-height:1.5;
+      color:#f0f0f0;
+    }
+
+    /* FOOTER */
+    footer{
+      text-align:center;
+      padding:25px;
+      background:#000;
+      color:#aaa;
+      font-size:14px;
+    }
+
+    /* MOBILE */
+    @media(max-width:900px){
+
+      .navbar{
+        flex-direction:column;
+        gap:25px;
+        padding:30px;
+      }
+
+      .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .content{
+        flex-direction:column;
+        text-align:center;
+        padding:40px 25px 80px;
+      }
+
+      .left h1{
+        font-size:56px;
+      }
+
+      .right{
+        text-align:center;
+      }
+
+      .buttons{
+        justify-content:center;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+
+    <!-- NAV -->
+    <nav class="navbar">
+      <div class="logo">
+        YOUR<br>NAME
+      </div>
+
+      <div class="menu">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+      <div class="left">
+        <h1>
+          Creative<br>
+          Portfolio
+        </h1>
+
+        <p>
+          我是你的名字，一位專注於設計、創作與品牌呈現的個人創作者。
+        </p>
+
+        <div class="buttons">
+          <!-- 作品 PDF -->
+          <a class="btn btn-primary" href="work.pdf" target="_blank">
+            查看作品集
+          </a>
+
+          <!-- 聯絡 -->
+          <a class="btn btn-outline" href="mailto:youremail@example.com">
+            聯絡我
+          </a>
+        </div>
+      </div>
+
+      <div class="right">
+        <h2>About Me</h2>
+
+        <p>
+          擅長將想法轉化為具有吸引力的視覺與內容，
+          建立令人印象深刻的個人品牌與作品呈現。
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Your Name. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
